@@ -451,7 +451,7 @@ export default function Home() {
       {/* 7. Contact Section & Footer */}
       <section className="contact-section" id="contact">
         <div className="container">
-          <h2 className="section-title">06. Get In Touch</h2>
+          <h2 className="section-title"> Get In Touch</h2>
           
           <div className="contact-grid-simple">
             <div className="contact-detail-item glass-card">
